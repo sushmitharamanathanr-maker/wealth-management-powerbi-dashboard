@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sushmitha Ramanathan | Power BI Portfolio</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f4f6f9; color: #1f2937; }
+    header { background: #1F4E78; color: white; padding: 40px 20px; text-align: center; }
+    .container { max-width: 1000px; margin: 30px auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    h2 { color: #1F4E78; border-bottom: 2px solid #e5e7eb; padding-bottom: 8px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+    .kpi-card { background: #f8fafc; border-left: 4px solid #1F4E78; padding: 15px; border-radius: 6px; }
+    .kpi-card h3 { margin: 0; font-size: 22px; color: #1F4E78; }
+    .kpi-card p { margin: 5px 0 0; font-size: 13px; color: #64748b; }
+    img { width: 100%; border-radius: 8px; border: 1px solid #e2e8f0; margin: 15px 0; }
+    .btn { display: inline-block; background: #1F4E78; color: white; padding: 12px 20px; text-decoration: none; border-radius: 6px; font-weight: bold; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wealth Management Operations & SLA Risk Dashboard</h1>
+    <p>Power BI • DAX • Power Query • BFSI Operations Analytics | Built by Sushmitha Ramanathan</p>
+  </header>
+
+  <div class="container">
+    <h2>Project Overview</h2>
+    <p>End-to-end 3-page interactive Power BI dashboard analyzing <strong>5,000+ wealth management transactions</strong> across Ultra-HNI, HNI, and Retail client tiers to monitor SLA compliance, turnaround time (TAT), and financial exposure.</p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><h3>5,000+</h3><p>Transactions Analyzed</p></div>
+      <div class="kpi-card"><h3>85.0%</h3><p>Daily SLA Target Benchmark</p></div>
+      <div class="kpi-card"><h3>70%+</h3><p>Value at Risk in Ultra-HNI</p></div>
+      <div class="kpi-card"><h3>3 Pages</h3><p>Executive, Root Cause & Team View</p></div>
+    </div>
+
+    <h2>Page 1: Executive Summary</h2>
+    <img src="page1.png" alt="Executive Summary Dashboard" />
+
+    <h2>Page 2: Root Cause & Risk Queue</h2>
+    <img src="page2.png" alt="Root Cause Decomposition Tree" />
+
+    <h2>Page 3: Analyst Performance & Capacity</h2>
+    <img src="page3.png" alt="Analyst Performance Heatmap" />
+
+    <h2>Key Technical Highlights</h2>
+    <ul>
+      <li><strong>Power Query ETL:</strong> Timestamp standardization, date extraction, and automated data cleansing.</li>
+      <li><strong>DAX Measures:</strong> SLA Compliance %, 85% SLA Target Benchmark, Avg TAT (Hrs), First-Time-Right %, and Value at Risk (INR).</li>
+      <li><strong>Actionable Insights:</strong> Pinpointed bottlenecks in KYC Remediation and Account Onboarding, prioritizing high-value Ultra-HNI escalations.</li>
+    </ul>
+
+    <a class="btn" href="KPI%20dashboards.pbix" download>Download Power BI File (.pbix)</a>
+  </div>
+</body>
+</html>
